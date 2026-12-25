@@ -7,7 +7,11 @@ Find five vacuum tubes, restart the transmitter and reach the lift. Something he
 
 ## Play
 
-Open `index.html` in Chrome or Edge. There is no build step. Headphones recommended.
+**[Play in the browser · 브라우저에서 바로 플레이](https://nupar.github.io/sign-off/)**
+
+Best in Chrome or Edge on a computer with a mouse and keyboard. Headphones recommended.
+
+To run it from a copy of the code, open `index.html`. There is no build step.
 
 | Key | Action |
 |---|---|
